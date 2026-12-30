@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "type": "card",
+      "title": "For Thembalethu",
+      "text": "I made this little surprise just to remind you how loved, brave, and wonderful you are.",
+      "color": "pink",
+      "layout": "centered"
+    },
+    {
+      "type": "text",
+      "title": "A Little Note",
+      "text": "Take a deep breath, drink some water, and smile. You deserve gentle days and warm evenings."
+    },
+    {
+      "type": "image",
+      "data": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2ctAAAB/klEQVR42u3dQRWAIBBFUfMYwRI2MJF57EIFA7jFCi7wDDB38QLw5+5Z6v1UKarFCAJQAEoACkAJQAEoASgAJQAFoASgAJQAFIASgAJQAlAASkMB3NYjpN4Pkm0XAAEEEEAADQ0ggAACaGgAAQQQQEPbBUAAATS0XcYC+PXBZT9DijqIXQAEEEAA7QIggAACaBcAAQQQQAANDSCAAAJoaAB7Bth6wHqVpkUdpHdYvUMFEEAAAQQQQAABBBBAAAEEEEAAAQQQQAABBBDA3ABnORyAAApAAAEEUAACCCCAAhBAAAEUgAACCKAyARSAAApAAQigABSAAApAAQigABSAAApAAQigABSAAApAAQgggAAKQAABBFAAAgjg/wBBBctPSQIQQAABFIAAAgigAAQQQAAFIIAAAigAQQULQAEIIIAACkAAAQQQQAABBBBAAAEEEEAAAQQQ1LlhAQgggAACCCCAAAIIIIAAAggggAACCCCAAAIIIICgzgsLQAABBBBAAAEEEEAAAQQQQAABBBBAAAEEEEAAAcwENRssAAEEEEAAAQQQQAABBBBAAAEEEEAAAQQQQAABBHAGqGABCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggBKAAlACUABKAApAAWgEASgAJQAFoASgAJQAFIASgAJQAlAASg17AdPJ9o6G1oIIAAAAAElFTkSuQmCC",
+      "caption": "A tiny pixel heart for you ♥"
+    },
+    {
+      "type": "card",
+      "title": "Why You Matter",
+      "text": "Every small step counts. Keep going at your own pace — brighter chapters are already on their way.",
+      "color": "lavender",
+      "layout": "letter"
+    },
+    {
+      "type": "card",
+      "title": "Today's Reminder",
+      "text": "Rest is part of growing too. You do not have to carry everything at once.",
+      "color": "peach",
+      "layout": "banner"
+    },
+    {
+      "type": "card",
+      "title": "Sticky Note",
+      "text": "Thank you for being here. Always cheering for you!",
+      "color": "gold",
+      "layout": "note"
+    },
+    {
+      "type": "link",
+      "label": "A peaceful corner of the web",
+      "description": "Opens securely in your browser (https only).",
+      "url": "https://example.com"
+    }
+  ]
+}
