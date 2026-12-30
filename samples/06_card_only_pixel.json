@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "type": "card",
+      "title": "For Thembalethu",
+      "text": "A special message.",
+      "color": "pink",
+      "layout": "centered"
+    }
+  ]
+}

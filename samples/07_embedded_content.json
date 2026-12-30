@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "title": "MEDIA SURPRISE",
+  "items": [
+    {
+      "type": "embed",
+      "title": "Spotify Track",
+      "url": "https://open.spotify.com/track/4cOdK2wGLETKBW3PvgPWqT",
+      "caption": "Press play whenever you need a smile",
+      "height": 180
+    },
+    {
+      "type": "embed",
+      "title": "YouTube Video",
+      "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "caption": "Watch right inside the app or open in browser",
+      "height": 260
+    },
+    {
+      "type": "embed",
+      "title": "Blocked Site Fallback Test",
+      "url": "https://github.com/spailasoft7/Ourhope",
+      "caption": "Sites that block embedding show a clean browser fallback",
+      "height": 180
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "version": 2,
+  "title": "FOR YOU",
+  "subtitle": "UNIVERSAL SURPRISE",
+  "items": [
+    {
+      "type": "card",
+      "style": "glass",
+      "subtitle": "Chapter One",
+      "title": "Open Slowly",
+      "text": "Here is a mix of a modern card, music, a photo, animated HTML, and a link — all in one surprise.",
+      "align": "center"
+    },
+    {
+      "type": "text",
+      "title": "A Quick Reminder",
+      "text": "You deserve gentle days, warm evenings, and good music.",
+      "align": "left",
+      "background": "#FFFBF7",
+      "textColor": "#3A2A5E",
+      "typography": "sans"
+    },
+    {
+      "type": "embed",
+      "title": "Listen",
+      "url": "https://open.spotify.com/track/4cOdK2wGLETKBW3PvgPWqT",
+      "height": 180
+    },
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=1200",
+      "caption": "A bright moment",
+      "size": "medium",
+      "style": "modern",
+      "cornerRadius": 14
+    },
+    {
+      "type": "html",
+      "height": 170,
+      "html": "<div style='background:#fff0f6;border:2px dashed #e04f91;border-radius:14px;padding:18px;text-align:center;color:#8c2457'><strong>Custom HTML Block</strong><p style='margin:6px 0 0;color:#3a2a5e'>Styled safely without JavaScript.</p></div>"
+    },
+    {
+      "type": "link",
+      "label": "Open External Surprise",
+      "description": "Opens securely in your browser",
+      "url": "https://example.com",
+      "style": "modern"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "items": [
+    {
+      "type": "image",
+      "url": "https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=1200",
+      "caption": "A special view just for you",
+      "size": "large",
+      "fit": "contain",
+      "align": "center",
+      "style": "modern",
+      "cornerRadius": 16
+    }
+  ]
+}

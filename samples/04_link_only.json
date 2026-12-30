@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "items": [
+    {
+      "type": "link",
+      "label": "Open Your Playlist",
+      "description": "A collection of songs that remind me of you",
+      "url": "https://open.spotify.com/playlist/37i9dQZF1DXcBWIGoYBM5M",
+      "style": "pill",
+      "background": "#E04F91",
+      "textColor": "#FFFFFF"
+    }
+  ]
+}

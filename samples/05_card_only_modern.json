@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "items": [
+    {
+      "type": "card",
+      "style": "gradient",
+      "subtitle": "Just For You",
+      "title": "You Are Extraordinary",
+      "text": "Thank you for bringing warmth and kindness into every room you walk into.",
+      "footer": "Always rooting for you",
+      "gradient": ["#E04F91", "#7B5AA6"],
+      "typography": "sans",
+      "align": "center",
+      "cornerRadius": 20,
+      "padding": 24
+    }
+  ]
+}

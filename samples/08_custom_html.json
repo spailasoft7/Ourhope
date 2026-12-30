@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "items": [
+    {
+      "type": "html",
+      "title": "Animated Greeting Card",
+      "height": 240,
+      "caption": "Pure HTML & CSS animation running in a sandboxed WebView",
+      "html": "<style>@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}.card{background:linear-gradient(135deg,#ffd6e8,#e6d6ff);border-radius:18px;padding:24px;text-align:center;color:#3a2a5e;border:2px solid #f29ec4}.heart{font-size:42px;display:inline-block;animation:float 2s ease-in-out infinite}h2{margin:8px 0 6px;font-size:20px;color:#8c2457}p{margin:0;font-size:14px;line-height:1.5}</style><div class='card'><div class='heart'>💖</div><h2>Thinking of You</h2><p>Every small moment with you is my favorite.</p></div>"
+    }
+  ]
+}

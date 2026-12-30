@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "items": [
+    {
+      "type": "text",
+      "title": "Good Morning",
+      "paragraphs": [
+        "Wishing you a calm, bright day ahead.",
+        "Take a deep breath, drink some water, and remember how much you are appreciated."
+      ],
+      "align": "center",
+      "background": "#FFF4F8",
+      "titleColor": "#8C2457",
+      "textColor": "#3A2A5E",
+      "borderColor": "#FAD0E4",
+      "typography": "serif",
+      "fontSize": 16
+    }
+  ]
+}
